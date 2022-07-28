@@ -25,6 +25,10 @@ The program will now continuously look for new messages in the log,
 and if it finds a command, 
 it will automatically handle it.
 
+The next time you open the program, 
+it will start in the taskbar
+and automatically scan for commands.
+
 ## Mod Files
 Mod files written by this program will be placed in the new "data\mod_config" folder. 
 Each mod gets its own folder, with each different command getting a file.\
